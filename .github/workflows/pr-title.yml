@@ -15,7 +15,7 @@ permissions:
 jobs:
   conform:
     name: PR Title
-    runs-on: blacksmith-2vcpu-ubuntu-2404
+    runs-on: blacksmith-2vcpu-ubuntu-2404-arm
     timeout-minutes: 5
     steps:
       - name: Detect current PR state
@@ -331,7 +331,7 @@ jobs:
         run: |
           set -euo pipefail
 
-          asset="conform-linux-amd64"
+          asset="conform-linux-arm64"
           install_dir="$HOME/.local/bin"
           download_dir="${RUNNER_TEMP}/conform"
 
